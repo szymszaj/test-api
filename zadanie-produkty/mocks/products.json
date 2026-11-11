@@ -1,0 +1,20 @@
+[
+  { "id": 1, "name": "Słuchawki bezprzewodowe NoiseFree Pro", "category": "Elektronika", "price": 349, "rating": 4.6, "inStock": true },
+  { "id": 2, "name": "Smartwatch FitPulse 2", "category": "Elektronika", "price": 599, "rating": 4.3, "inStock": true },
+  { "id": 3, "name": "Ekspres do kawy z wbudowanym młynkiem i funkcją spieniania mleka do kawy mlecznej", "category": "AGD", "price": 1299, "rating": 4.7, "inStock": false },
+  { "id": 4, "name": "Robot kuchenny MultiChef 900", "category": "AGD", "price": 749, "rating": 4.1, "inStock": true },
+  { "id": 5, "name": "Kurtka zimowa ThermoShield", "category": "Moda", "price": 429, "rating": 4.4, "inStock": true },
+  { "id": 6, "name": "Buty do biegania AirRunner X", "category": "Sport", "price": 389, "rating": 4.5, "inStock": true },
+  { "id": 7, "name": "Mata do jogi Grip+ antypoślizgowa", "category": "Sport", "price": 89, "rating": 4.2, "inStock": true },
+  { "id": 8, "name": "Krem nawilżający do twarzy z kwasem hialuronowym na dzień i noc", "category": "Uroda", "price": 69, "rating": 4.0, "inStock": true },
+  { "id": 9, "name": "Zestaw szczotek do makijażu profesjonalny 12 elementów", "category": "Uroda", "price": 129, "rating": 4.3, "inStock": false },
+  { "id": 10, "name": "Klocki konstrukcyjne BuildCity 1500 elementów", "category": "Zabawki", "price": 219, "rating": 4.8, "inStock": true },
+  { "id": 11, "name": "Gra planszowa Kolonizatorzy Nowego Świata", "category": "Zabawki", "price": 159, "rating": 4.6, "inStock": true },
+  { "id": 12, "name": "Atlas geograficzny świata – wydanie rozszerzone z mapami historycznymi", "category": "Książki", "price": 99, "rating": 4.5, "inStock": true },
+  { "id": 13, "name": "Powieść: Cienie nad Wisłą", "category": "Książki", "price": 39, "rating": 4.1, "inStock": true },
+  { "id": 14, "name": "Lampa biurkowa LED z regulacją temperatury światła", "category": "Dom i ogród", "price": 149, "rating": 4.2, "inStock": true },
+  { "id": 15, "name": "Doniczka ceramiczna z podstawką, komplet 3 sztuk w różnych rozmiarach", "category": "Dom i ogród", "price": 79, "rating": 3.9, "inStock": false },
+  { "id": 16, "name": "Odkurzacz bezprzewodowy CycloneMax 2 w 1", "category": "AGD", "price": 899, "rating": 4.4, "inStock": true },
+  { "id": 17, "name": "Powerbank 20000 mAh z szybkim ładowaniem USB-C", "category": "Elektronika", "price": 139, "rating": 4.5, "inStock": true },
+  { "id": 18, "name": "Plecak miejski wodoodporny z kieszenią na laptopa 15 cali", "category": "Moda", "price": 199, "rating": 4.3, "inStock": true }
+]
