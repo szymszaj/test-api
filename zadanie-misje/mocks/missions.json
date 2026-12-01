@@ -1,0 +1,20 @@
+[
+  { "id": 1, "name": "Apollo 11", "agency": "NASA", "destination": "Księżyc", "launchYear": 1969, "crewSize": 3, "crewed": true, "cost": 25000 },
+  { "id": 2, "name": "Voyager 1", "agency": "NASA", "destination": "Przestrzeń międzygwiezdna", "launchYear": 1977, "crewSize": 0, "crewed": false, "cost": 865 },
+  { "id": 3, "name": "Mars 2020 – Perseverance", "agency": "NASA", "destination": "Mars", "launchYear": 2020, "crewSize": 0, "crewed": false, "cost": 2700 },
+  { "id": 4, "name": "New Horizons", "agency": "NASA", "destination": "Pluton", "launchYear": 2006, "crewSize": 0, "crewed": false, "cost": 700 },
+  { "id": 5, "name": "Parker Solar Probe", "agency": "NASA", "destination": "Słońce", "launchYear": 2018, "crewSize": 0, "crewed": false, "cost": 1500 },
+  { "id": 6, "name": "Artemis II", "agency": "NASA", "destination": "Księżyc", "launchYear": 2026, "crewSize": 4, "crewed": true, "cost": 4100 },
+  { "id": 7, "name": "Rosetta", "agency": "ESA", "destination": "Kometa 67P", "launchYear": 2004, "crewSize": 0, "crewed": false, "cost": 1400 },
+  { "id": 8, "name": "BepiColombo", "agency": "ESA", "destination": "Merkury", "launchYear": 2018, "crewSize": 0, "crewed": false, "cost": 1700 },
+  { "id": 9, "name": "ExoMars – Rosalind Franklin", "agency": "ESA", "destination": "Mars", "launchYear": 2028, "crewSize": 0, "crewed": false, "cost": 1300 },
+  { "id": 10, "name": "James Webb Space Telescope", "agency": "ESA", "destination": "Punkt L2", "launchYear": 2021, "crewSize": 0, "crewed": false, "cost": 10000 },
+  { "id": 11, "name": "Chang'e 5", "agency": "CNSA", "destination": "Księżyc", "launchYear": 2020, "crewSize": 0, "crewed": false, "cost": 1540 },
+  { "id": 12, "name": "Tianwen-1", "agency": "CNSA", "destination": "Mars", "launchYear": 2020, "crewSize": 0, "crewed": false, "cost": 1700 },
+  { "id": 13, "name": "Shenzhou-17", "agency": "CNSA", "destination": "Stacja Tiangong", "launchYear": 2023, "crewSize": 3, "crewed": true, "cost": 210 },
+  { "id": 14, "name": "Hayabusa2", "agency": "JAXA", "destination": "Planetoida Ryugu", "launchYear": 2014, "crewSize": 0, "crewed": false, "cost": 300 },
+  { "id": 15, "name": "Chandrayaan-3", "agency": "ISRO", "destination": "Księżyc", "launchYear": 2023, "crewSize": 0, "crewed": false, "cost": 75 },
+  { "id": 16, "name": "Soyuz MS-25", "agency": "Roscosmos", "destination": "Stacja ISS", "launchYear": 2024, "crewSize": 3, "crewed": true, "cost": 100 },
+  { "id": 17, "name": "Crew Dragon Demo-2", "agency": "SpaceX", "destination": "Stacja ISS", "launchYear": 2020, "crewSize": 2, "crewed": true, "cost": 55 },
+  { "id": 18, "name": "Starship Flight Test 4", "agency": "SpaceX", "destination": "Orbita Ziemi", "launchYear": 2024, "crewSize": 0, "crewed": false, "cost": 900 }
+]
